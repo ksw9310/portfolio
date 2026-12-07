@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>강상욱 · Portfolio</title>
+<title>강상욱 · Portfolio | ITJAK</title>
+<meta name="description" content="강상욱의 개발 포트폴리오. 웹 퍼블리싱, 프론트엔드, 소상공인 업무 자동화 및 맞춤형 웹앱 프로젝트.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Pretendard:wght@300;400;500;600&display=swap" rel="stylesheet">
 <style>
@@ -374,6 +375,15 @@
     .contact-inner { flex-direction: column; align-items: flex-start; gap: 2rem; }
     footer { flex-direction: column; gap: 0.5rem; text-align: center; }
   }
+  .project-featured { grid-column: span 2; }
+  section { scroll-margin-top: 72px; }
+  @media (max-width: 768px) {
+    .project-featured { grid-column: span 1; }
+    .hero-name { font-size: clamp(3rem, 13vw, 6rem); }
+    .hero-meta { flex-wrap: wrap; gap: 1rem; }
+    .project-card { padding: 1.5rem; }
+    .contact-links { align-items: flex-start; overflow-wrap: anywhere; }
+  }
 </style>
 </head>
 <body>
@@ -395,13 +405,13 @@
   <p class="hero-label">Web Publisher · Frontend Developer · 4 years</p>
   <h1 class="hero-name">KANG<br><span>SANGWOOK</span></h1>
   <p class="hero-desc">
-    커머스 플랫폼, 모바일 앱, 페이먼트 시스템의 화면과 UI를 직접 구현하고 배포해왔습니다.
-    AI 도구를 결합해 기획부터 배포까지 혼자 수행하는 방식으로 일합니다.
+    커머스 플랫폼, 모바일 앱, 페이먼트 시스템의 화면 개발 경험을 바탕으로 소상공인 업무 자동화와 맞춤형 웹앱을 개발합니다.
+    잇작(ITJAK) 프로젝트를 통해 현장의 불편함을 기술로 해결합니다.
   </p>
   <div class="hero-meta">
     <div><span>4년</span>총 경력</div>
     <div><span>Incheon, KR</span>근무지역</div>
-    <div><span>Web · App · Payment</span>주요 도메인</div>
+    <div><span>Web · App · B2B</span>주요 도메인</div>
   </div>
 </div>
 
@@ -414,8 +424,56 @@
 
   <div class="projects-grid">
 
+        <article class="project-card">
+      <p class="project-tag">잇작 · 업무 자동화 데모</p>
+      <h3 class="project-name">ITJAK Margin</h3>
+      <p class="project-desc">상품 원가, 판매가, 마진을 관리하고 수익 구조를 파악하기 위한 소상공인용 웹앱.</p>
+      <div class="project-stack"><span class="stack-tag">원가 관리</span><span class="stack-tag">수익 분석</span></div>
+      <div class="project-footer"><span class="project-url">데모 · 공개 링크 미등록</span></div>
+    </article>
+
+    <article class="project-card">
+      <p class="project-tag">잇작 · 업무 자동화 데모</p>
+      <h3 class="project-name">ITJAK Shift</h3>
+      <p class="project-desc">직원별 희망 휴무일과 근무 조건을 반영해 근무표 자동 편성을 지원하는 웹앱.</p>
+      <div class="project-stack"><span class="stack-tag">스케줄링</span><span class="stack-tag">업무 자동화</span></div>
+      <div class="project-footer"><span class="project-url">데모 · 공개 링크 미등록</span></div>
+    </article>
+
+    <article class="project-card">
+      <p class="project-tag">잇작 · 개발 프로젝트</p>
+      <h3 class="project-name">ITJAK Stock</h3>
+      <p class="project-desc">재고 수량과 입출고 내역을 관리하기 위한 재고수불 시스템.</p>
+      <div class="project-stack"><span class="stack-tag">재고 관리</span><span class="stack-tag">입출고</span></div>
+      <div class="project-footer"><span class="project-url">개발 프로젝트 · 공개 링크 미등록</span></div>
+    </article>
+
+    <article class="project-card">
+      <p class="project-tag">잇작 · 예약 시스템 데모</p>
+      <h3 class="project-name">온하루 스튜디오</h3>
+      <p class="project-desc">고객 예약 화면과 관리자 예약 관리 화면을 갖춘 소상공인 예약 홈페이지 데모.</p>
+      <div class="project-stack"><span class="stack-tag">React</span><span class="stack-tag">TypeScript</span><span class="stack-tag">Vite</span></div>
+      <div class="project-footer"><span class="project-url">데모 · 공개 링크 미등록</span></div>
+    </article>
+
+    <a class="project-card" href="https://twoworlds-five.vercel.app" target="_blank" rel="noopener noreferrer">
+      <p class="project-tag">Personal Project · 배포 확인</p>
+      <h3 class="project-name">TwoWorlds</h3>
+      <p class="project-desc">국제커플을 위한 다국어 소통 웹앱. 계정 연결과 커플 전용 공간을 중심으로 개발.</p>
+      <div class="project-stack"><span class="stack-tag">웹앱</span><span class="stack-tag">다국어</span><span class="stack-tag">커플 연결</span></div>
+      <div class="project-footer"><span class="project-url">twoworlds-five.vercel.app</span><span class="project-arrow">↗</span></div>
+    </a>
+
+    <a class="project-card" href="https://github.com/ksw9310/self-gym" target="_blank" rel="noopener noreferrer">
+      <p class="project-tag">Personal Project · 소스 공개</p>
+      <h3 class="project-name">Self Gym</h3>
+      <p class="project-desc">개인 운동 관리를 위한 웹 프로젝트.</p>
+      <div class="project-stack"><span class="stack-tag">운동 관리</span><span class="stack-tag">웹앱</span></div>
+      <div class="project-footer"><span class="project-url">GitHub 소스 보기</span><span class="project-arrow">↗</span></div>
+    </a>
+
     <!-- KoreanLive - featured full width -->
-    <a class="project-card project-featured" href="https://koreanlive.live" target="_blank">
+    <a class="project-card project-featured" href="https://koreanlive.live" target="_blank" rel="noopener noreferrer">
       <div>
         <p class="project-tag">Personal Project</p>
         <h3 class="project-name" style="font-size:2rem;">KoreanLive</h3>
@@ -437,7 +495,7 @@
     </a>
 
     <!-- ksurvivalkit -->
-    <a class="project-card" href="https://www.ksurvivalkit.com/en" target="_blank">
+    <a class="project-card" href="https://www.ksurvivalkit.com/en" target="_blank" rel="noopener noreferrer">
       <p class="project-tag">Personal Project</p>
       <h3 class="project-name">Korea Survival Kit</h3>
       <p class="project-desc">
@@ -456,7 +514,7 @@
     </a>
 
     <!-- thxpay -->
-    <a class="project-card" href="https://thxpay.co.kr" target="_blank">
+    <a class="project-card" href="https://thxpay.co.kr" target="_blank" rel="noopener noreferrer">
       <p class="project-tag company">Company Project · 한우리핀테크</p>
       <h3 class="project-name">THX Pay</h3>
       <p class="project-desc">
@@ -475,7 +533,7 @@
     </a>
 
     <!-- matchupmarketing -->
-    <a class="project-card" href="https://www.matchupmarketing.kr/" target="_blank">
+    <a class="project-card" href="https://www.matchupmarketing.kr/" target="_blank" rel="noopener noreferrer">
       <p class="project-tag company">Freelance / Client Project</p>
       <h3 class="project-name">MatchUp Marketing</h3>
       <p class="project-desc">
@@ -512,6 +570,7 @@
         <li class="primary">Next.js</li>
         <li>React</li>
         <li>TypeScript</li>
+        <li>Vite</li>
         <li>PHP</li>
       </ul>
     </div>
@@ -532,6 +591,7 @@
         <li>PG사 API 연동 (프론트)</li>
         <li>Vercel 배포</li>
         <li>Git / GitHub</li>
+        <li>Supabase 활용</li>
       </ul>
     </div>
   </div>
@@ -550,8 +610,8 @@
         <div class="stat-label">Years of experience</div>
       </div>
       <div class="stat-item">
-        <div class="stat-num">4</div>
-        <div class="stat-label">Projects</div>
+        <div class="stat-num">10</div>
+        <div class="stat-label">Projects &amp; demos</div>
       </div>
       <div class="stat-item">
         <div class="stat-num">2</div>
@@ -570,7 +630,7 @@
         현재 저의 핵심 개발 방식입니다.
       </p>
       <p>
-        기술보다 <strong>문제 해결과 실행</strong>에 더 관심이 있습니다.
+        잇작(ITJAK)에서는 매장 운영 경험을 바탕으로 예약, 원가, 근무표, 재고 관리 등 실무 문제를 웹앱으로 풀어냅니다. 기술보다 <strong>문제 해결과 실행</strong>에 더 관심이 있습니다.
         만들어야 할 것이 있으면 방법을 찾아서 만듭니다.
       </p>
     </div>
@@ -589,7 +649,8 @@
     </div>
     <div class="contact-links">
       <a class="contact-link" href="mailto:rkdtksdnr93@gmail.com">rkdtksdnr93@gmail.com ↗</a>
-      <a class="contact-link" href="https://www.ksurvivalkit.com/en" target="_blank">ksurvivalkit.com ↗</a>
+      <a class="contact-link" href="https://github.com/ksw9310" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+      <a class="contact-link" href="https://www.ksurvivalkit.com/en" target="_blank" rel="noopener noreferrer">ksurvivalkit.com ↗</a>
     </div>
   </div>
 </section>
