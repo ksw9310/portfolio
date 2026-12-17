@@ -429,13 +429,14 @@
     .nav-links a:nth-child(n+4){display:none;}
     .nav-logo {flex-shrink:0;}
   }
+.support-list{border-top:1px solid var(--border,#333)}.support-list article{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px;padding:20px 0;border-bottom:1px solid var(--border,#333)}.support-list h3{font-size:1rem;margin:0;color:var(--accent)}.support-list p{font-size:.9rem;margin:0;line-height:1.65}.project-footer{flex-wrap:wrap;gap:12px}.project-card{scroll-margin-top:90px}@media(max-width:600px){.support-list article{grid-template-columns:1fr;gap:6px}}
 </style>
 </head>
 <body>
 <nav aria-label="주요 메뉴">
   <div class="nav-logo">KSW</div>
   <div class="nav-links">
-    <a href="#projects">Projects</a><a href="#cases">Cases</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#other">More</a><a href="#contact">Contact</a>
+    <a href="#projects">Projects</a><a href="#cases">Cases</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#about">About</a><a href="#other">Additional</a><a href="#contact">Contact</a>
   </div>
 </nav>
 <main>
@@ -448,62 +449,46 @@
   <div class="hero-actions"><a class="action primary" href="#projects">VIEW PROJECTS ↘</a><a class="action" href="https://github.com/ksw9310" target="_blank" rel="noopener noreferrer">GITHUB ↗</a></div>
   <div class="hero-meta"><div><span>6년 이상</span>웹개발 실무 경력</div><div><span>Incheon, KR</span>근무지역</div><div><span>HSK 5급</span>중국어 역량</div></div>
 </div>
-<section id="projects">
-  <div class="section-header"><h2 class="section-title">Featured Projects</h2><span class="section-num">01 / 06</span></div>
-  <p class="section-intro">현장 업무를 이해하고 문제를 기능으로 구현하는 프로젝트를 중심으로 소개합니다. 회사 실무, 개인 프로젝트, 데모를 구분했습니다.</p>
-  <div class="projects-grid">
-    <article class="project-card hero-project">
-      <p class="project-tag">ITJAK · 개인 개발 데모</p><h3 class="project-name">ITJAK Margin / 마진랩</h3>
-      <p class="project-desc">소상공인의 메뉴 원가와 판매 수익 관리를 위한 웹앱.</p>
-      <dl class="project-facts"><div><dt>문제</dt><dd>재료 단가와 사용량이 바뀔 때 메뉴별 원가를 일관되게 관리하기 어렵습니다.</dd></div><div><dt>구현 범위</dt><dd>재료 및 레시피 관리, 메뉴 원가 계산, 판매가·마진 확인, 배달 관련 비용 관리.</dd></div><div><dt>검증 포인트</dt><dd>재료 사용량 변경 시 원가 재계산, 단위 환산, 입력값 변경에 따른 결과 일관성.</dd></div></dl>
-      <div class="flow" aria-label="원가 계산 개념 흐름"><span>재료 단가·사용량</span><b>→</b><span>레시피</span><b>→</b><span>메뉴 원가</span><b>→</b><span>수익 확인</span></div>
-      <div class="project-stack"><span class="stack-tag">원가 계산</span><span class="stack-tag">데이터 관리</span><span class="stack-tag">업무 자동화</span></div>
-      <div class="project-footer"><span class="project-url">개인 프로젝트 · 접근 제한된 데모</span><a class="project-link" href="#case-margin">문제 해결 사례</a></div>
-    </article>
-    <article class="project-card">
-      <p class="project-tag">ITJAK · 현장 맞춤형 개발</p><h3 class="project-name">메이드림 맞춤형 원가 관리</h3>
-      <dl class="project-facts"><div><dt>문제</dt><dd>실제 카페의 메뉴·재료 관리 흐름에 맞춘 원가 관리 도구가 필요합니다.</dd></div><div><dt>접근</dt><dd>마진랩을 기반으로 매장용 별도 버전을 구성하고 지정 사용자 접근 방식을 검토하는 프로젝트입니다.</dd></div></dl>
-      <div class="project-stack"><span class="stack-tag">맞춤형 솔루션</span><span class="stack-tag">접근 제어 검토</span></div>
-      <div class="project-footer"><span class="project-url">개인 개발 사례 · 도입 여부 미확정 · 내부 데이터 비공개</span></div>
-    </article>
-    <article class="project-card">
-      <p class="project-tag">ITJAK · 개인 개발 데모</p><h3 class="project-name">ITJAK Shift</h3>
-      <dl class="project-facts"><div><dt>문제</dt><dd>연중무휴 매장의 인원과 희망 휴무를 반영한 근무표 작성이 복잡합니다.</dd></div><div><dt>구현 범위</dt><dd>직원별 희망 휴무와 근무 조건을 반영하는 자동 편성 지원.</dd></div><div><dt>검증 포인트</dt><dd>희망 휴무 반영, 근무일 균형, 마감 후 다음 날 오픈 최소화, 인원 부족 시 조건 충돌 확인.</dd></div></dl>
-      <div class="project-stack"><span class="stack-tag">스케줄링</span><span class="stack-tag">제약 조건</span></div>
-      <div class="project-footer"><span class="project-url">개인 데모 · 접근 제한된 데모</span><a class="project-link" href="#case-shift">문제 해결 사례</a></div>
-    </article>
-    <article class="project-card">
-      <p class="project-tag">ITJAK · 개인 개발 프로젝트</p><h3 class="project-name">ITJAK Stock</h3>
-      <dl class="project-facts"><div><dt>문제</dt><dd>입출고 내역과 현재 재고를 한곳에서 확인하기 어렵습니다.</dd></div><div><dt>구현 범위</dt><dd>재고 수량과 입출고 내역을 관리하는 재고수불 시스템.</dd></div><div><dt>검증 포인트</dt><dd>수량 변경, 입출고 기록, 재고 합계 일관성.</dd></div></dl>
-      <div class="project-stack"><span class="stack-tag">재고 관리</span><span class="stack-tag">입출고</span></div>
-      <div class="project-footer"><span class="project-url">개인 프로젝트 · 원본 패키지 확인 · 공개 링크 미등록</span></div>
-    </article>
-    <article class="project-card">
-      <p class="project-tag">Personal Project · 배포 확인</p><h3 class="project-name">TwoWorlds</h3>
-      <dl class="project-facts"><div><dt>문제</dt><dd>다국어 사용자 간의 계정 연결과 커플 전용 공간이 필요합니다.</dd></div><div><dt>구현 범위</dt><dd>웹앱, 계정 인증 및 초대코드 기반 연결, 데이터베이스와 배포.</dd></div><div><dt>검증 포인트</dt><dd>인증 리다이렉트, 사용자 연결 및 요청 제한 관련 오류 재현과 점검.</dd></div></dl>
-      <div class="project-stack"><span class="stack-tag">Supabase</span><span class="stack-tag">Vercel</span><span class="stack-tag">인증</span></div>
-      <div class="project-footer"><span class="project-url">배포 이력 확인 · 접근 제한 유지</span><a class="project-link" href="#case-auth">문제 해결 사례</a></div>
-    </article>
-    <article class="project-card">
-      <p class="project-tag company">Company Project · 한우리핀테크</p><h3 class="project-name">THX Pay</h3>
-      <dl class="project-facts"><div><dt>업무 범위</dt><dd>결제 화면 및 흐름 UI 구현, PG사 API 프론트 연동.</dd></div><div><dt>구현 경험</dt><dd>결제 단계별 화면 분기 및 성공·실패 처리 UI 구현.</dd></div><div><dt>담당 범위 구분</dt><dd>프론트엔드 연동과 화면 구현 경험이며 결제 백엔드 전체를 단독 구축한 사례는 아닙니다.</dd></div></dl>
-      <div class="project-stack"><span class="stack-tag">JavaScript</span><span class="stack-tag">PG API</span><span class="stack-tag">결제 UX</span></div>
-      <div class="project-footer"><a class="project-link" href="https://thxpay.co.kr" target="_blank" rel="noopener noreferrer">관련 서비스 ↗</a></div>
-    </article>
-  </div>
-</section>
-<section id="cases">
-  <div class="section-header"><h2 class="section-title">Case Studies</h2><span class="section-num">02 / 06</span></div>
-  <p class="section-intro">개발 중 확인한 요구사항 및 오류를 바탕으로 점검 절차를 정리했습니다. 해결 완료 또는 성능 개선 수치는 별도 검증이 없는 경우 기재하지 않았습니다.</p>
-  <div class="case-grid">
-    <article class="case-card" id="case-margin"><p class="project-tag">01 · Data Consistency</p><h3>재료 사용량과 메뉴 원가의 연결</h3><p><strong>현상:</strong> 재료 사용량을 수정해도 메뉴 원가에 반영되지 않는 문제가 보고되었습니다.</p><p><strong>점검 절차:</strong> 입력값 저장 → 레시피 데이터 변경 → 계산 함수의 입력값 → 화면 갱신을 순서대로 확인합니다.</p><p><strong>재현 기준:</strong> 동일 재료의 사용량을 변경하고, 예상 원가와 화면 표시값을 비교합니다.</p><div class="flow"><span>입력 변경</span><b>→</b><span>데이터</span><b>→</b><span>재계산</span><b>→</b><span>검증</span></div><p class="note">검증 계획 · 수정 완료 여부 및 개선 수치 미확정</p></article>
-    <article class="case-card" id="case-shift"><p class="project-tag">02 · Business Rules</p><h3>근무표 자동 생성의 제약 조건</h3><p><strong>요구사항:</strong> 희망 휴무일 자동 반영, 유동적인 직원 수, 연중무휴 운영, 마감 후 오픈 최소화.</p><p><strong>접근:</strong> 반드시 만족해야 하는 조건과 가능한 한 충족할 조건을 구분하고, 조건이 충돌할 때 부족한 인력이나 시간대를 확인합니다.</p><p><strong>검증 기준:</strong> 휴무 누락, 중복 배정, 최소 근무 인원 미충족 여부를 확인합니다.</p><div class="flow"><span>직원·희망 휴무</span><b>→</b><span>조건</span><b>→</b><span>편성</span><b>→</b><span>충돌 확인</span></div><p class="note">요구사항 및 검증 기준 · 최적화 성능 수치 미측정</p></article>
-    <article class="case-card" id="case-auth"><p class="project-tag">03 · Authentication</p><h3>계정 인증 및 초대코드 연결</h3><p><strong>현상:</strong> 이메일 확인 후 리다이렉트, 초대코드 연결 실패 및 요청 제한 관련 문제가 보고되었습니다.</p><p><strong>점검 절차:</strong> 인증 설정과 허용 리다이렉트 주소, 요청 응답, 세션 상태, 계정 연결 권한을 구분하여 확인합니다.</p><p><strong>검증 기준:</strong> 테스트 계정 두 개로 가입·인증·연결 흐름을 재현하고 실패 시 안내를 확인합니다.</p><div class="flow"><span>브라우저</span><b>→</b><span>인증</span><b>→</b><span>연결 요청</span><b>→</b><span>응답</span></div><p class="note">오류 사례와 점검 계획 · 해결 완료 여부 미확정</p></article>
-    <article class="case-card"><p class="project-tag">04 · Learning Roadmap</p><h3>인프라 및 장애 대응 역량 확장</h3><p><strong>목표:</strong> 서비스 가용성 확인, HTTP 응답 코드, 로그 분석, 장애 재현 및 복구 확인.</p><p><strong>학습 계획:</strong> Linux, Docker, Shell, Python 및 모니터링 도구를 활용한 운영 실습.</p><p>ITJAK Ops는 이러한 실습을 위한 향후 프로젝트로 계획 중입니다.</p><p class="note">계획 단계 · 구현 완료 또는 실무 경험으로 표시하지 않음</p></article>
-  </div>
-</section>
+<section id="projects"><div class="section-header"><h2 class="section-title">Featured Projects</h2></div><p class="section-intro">웹서비스, 데이터 관리, 인증 및 업무 자동화를 보여주는 대표 개인 프로젝트 5개입니다.</p><div class="projects-grid"><article class="project-card hero-project" id="project-ksk">
+  <p class="project-tag">다국어 웹서비스 · 공개 소스</p><h3 class="project-name">K-Survival Kit</h3>
+  <p class="project-desc">한국 정착을 준비하는 외국인의 정보 탐색 부담을 줄이는 생활 가이드.</p>
+  <dl class="project-facts"><div><dt>문제</dt><dd>언어별로 분산된 정착 정보를 한곳에서 탐색해야 합니다.</dd></div><div><dt>구현 범위</dt><dd>언어별 경로, 정착 가이드, 체크리스트, 주변 탐색 및 커뮤니티 관련 화면.</dd></div><div><dt>검증 범위</dt><dd>언어 전환, 경로·콘텐츠 일관성, 커뮤니티 기능별 동작.</dd></div></dl>
+  <div class="project-stack"><span class="stack-tag">Next.js</span><span class="stack-tag">React</span><span class="stack-tag">TypeScript</span><span class="stack-tag">Supabase</span></div>
+  <div class="project-footer"><a class="project-link" href="https://www.ksurvivalkit.com/en" target="_blank" rel="noopener noreferrer">서비스 ↗</a> <a class="project-link" href="https://github.com/ksw9310/k-survival-kit" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></article>
+<article class="project-card" id="project-memora">
+  <p class="project-tag">학습 웹앱 · 비공개 소스</p><h3 class="project-name">Memora</h3>
+  <p class="project-desc">개인 단어장과 다국어 학습, 모바일 중심 암기 서비스를 구현했습니다.</p>
+  <dl class="project-facts"><div><dt>문제</dt><dd>비회원 학습 기록을 유지하면서 회원 데이터와 안전하게 분리해야 합니다.</dd></div><div><dt>구현 범위</dt><dd>비회원 로컬 저장, 이메일 인증, 사용자별 데이터 접근 제어, 학습 기록 동기화와 충돌 처리.</dd></div><div><dt>검증 범위</dt><dd>실제 이메일 가입·인증 및 동기화 시나리오 추가 검증 필요.</dd></div></dl>
+  <div class="project-stack"><span class="stack-tag">Vite</span><span class="stack-tag">JavaScript</span><span class="stack-tag">Supabase</span><span class="stack-tag">PostgreSQL</span></div>
+  <div class="project-footer"><span class="project-url">소스 비공개 · 구현 범위만 소개</span></div></article>
+<article class="project-card" id="project-stock">
+  <p class="project-tag">B2B 업무 도구 · 비공개 소스</p><h3 class="project-name">ITJAK Stock</h3>
+  <p class="project-desc">입출고·창고 이동 내역을 바탕으로 재고 오류를 줄이는 브라우저 데모.</p>
+  <dl class="project-facts"><div><dt>문제</dt><dd>수량 변경, 창고 이동, 과거 입출고 수정으로 재고가 불일치할 수 있습니다.</dd></div><div><dt>구현 범위</dt><dd>재고 계산, 음수 재고 방지, 쌍으로 기록하는 창고 이동, CSV 입출력, JSON 백업·복원.</dd></div><div><dt>검증 범위</dt><dd>브라우저 저장형 데모로 서버 동기화·다중 사용자 ERP는 범위 외. 테스트 코드 보유.</dd></div></dl>
+  <div class="project-stack"><span class="stack-tag">TypeScript</span><span class="stack-tag">재고 계산</span><span class="stack-tag">데이터 검증</span></div>
+  <div class="project-footer"><span class="project-url">소스 비공개 · 구현 범위만 소개</span></div></article>
+<article class="project-card" id="project-twoworlds">
+  <p class="project-tag">공동생활 웹앱 · 비공개 소스</p><h3 class="project-name">TwoWorlds</h3>
+  <p class="project-desc">국제커플의 계정 연결과 공유 일정 관리를 지원하는 다국어 웹앱.</p>
+  <dl class="project-facts"><div><dt>문제</dt><dd>서로 다른 언어의 두 사용자가 안전하게 연결하고 공동 데이터를 관리해야 합니다.</dd></div><div><dt>구현 범위</dt><dd>이메일 인증, 초대코드, 공동 일정, 한국어·영어·러시아어 UI, 계정 삭제 관련 데이터 처리.</dd></div><div><dt>검증 범위</dt><dd>배포 이력 확인. 두 계정의 가입·연결·실시간 동기화 종단 검증 필요.</dd></div></dl>
+  <div class="project-stack"><span class="stack-tag">Vite</span><span class="stack-tag">Supabase Auth</span><span class="stack-tag">PostgreSQL</span><span class="stack-tag">Realtime</span></div>
+  <div class="project-footer"><span class="project-url">소스 비공개 · 구현 범위만 소개</span></div></article>
+<article class="project-card" id="project-koreanlive">
+  <p class="project-tag">교육 플랫폼 · 공개 소스</p><h3 class="project-name">KoreanLive</h3>
+  <p class="project-desc">한국어 학습자와 튜터를 연결하는 온라인 수업 서비스.</p>
+  <dl class="project-facts"><div><dt>문제</dt><dd>튜터 탐색부터 수업 예약과 화상 수업까지 연결된 흐름이 필요합니다.</dd></div><div><dt>구현 범위</dt><dd>학생·튜터 대시보드, 예약 및 크레딧, 결제·화상 수업 연동 코드.</dd></div><div><dt>검증 범위</dt><dd>예약→결제→화상 수업의 전체 연동은 추가 검증 필요.</dd></div></dl>
+  <div class="project-stack"><span class="stack-tag">Next.js</span><span class="stack-tag">React</span><span class="stack-tag">TypeScript</span><span class="stack-tag">Prisma</span><span class="stack-tag">Clerk</span><span class="stack-tag">Stripe</span><span class="stack-tag">Daily</span></div>
+  <div class="project-footer"><a class="project-link" href="https://koreanlive.live" target="_blank" rel="noopener noreferrer">서비스 ↗</a> <a class="project-link" href="https://github.com/ksw9310/korean-live" target="_blank" rel="noopener noreferrer">GitHub ↗</a></div></article></div></section>
+<section id="cases"><div class="section-header"><h2 class="section-title">Engineering Cases</h2></div>
+<p class="section-intro">대표 프로젝트에서 고려한 데이터 정합성, 접근 제어 및 검증 기준입니다. 확인하지 않은 성과 수치는 표시하지 않습니다.</p>
+<div class="case-grid">
+<article class="case-card"><p class="project-tag">ITJAK Stock · 데이터 정합성</p><h3>재고 변동의 일관성</h3><p>입고·출고와 창고 이동의 기록을 기준으로 수량을 계산하고 음수 재고를 막는 규칙을 적용합니다.</p><div class="flow"><span>입출고</span><b>→</b><span>유효성 검사</span><b>→</b><span>재고 갱신</span></div><p class="note">검증 기준: 과거 기록 수정, 창고 이동 양쪽 수량, 음수 재고.</p></article>
+<article class="case-card"><p class="project-tag">Memora · 데이터 보존</p><h3>비회원 기록에서 회원 기록으로</h3><p>로컬 저장과 사용자별 서버 데이터의 경계를 두고, 최초 로그인 시 기록 유입 및 저장 충돌을 고려합니다.</p><div class="flow"><span>로컬 기록</span><b>→</b><span>인증</span><b>→</b><span>사용자별 저장</span></div><p class="note">검증 기준: 계정 분리, 최초 연결, 동시 수정 충돌.</p></article>
+<article class="case-card"><p class="project-tag">TwoWorlds · 인증</p><h3>초대코드 기반 계정 연결</h3><p>인증 리다이렉트, 세션 상태와 연결 권한을 구분하여 점검합니다.</p><div class="flow"><span>이메일 인증</span><b>→</b><span>초대코드</span><b>→</b><span>공유 데이터</span></div><p class="note">두 테스트 계정의 전체 연결 및 동기화 검증 필요.</p></article>
+<article class="case-card"><p class="project-tag">KoreanLive · 외부 서비스 연동</p><h3>예약·결제·수업 연결</h3><p>예약 상태와 결제 결과, 영상 수업 접근 권한이 서로 일치하는지 확인하는 것이 핵심입니다.</p><div class="flow"><span>예약</span><b>→</b><span>크레딧·결제</span><b>→</b><span>화상 수업</span></div><p class="note">전체 연동 검증 필요 · 실제 결제 성공률 미측정.</p></article>
+</div></section>
 <section id="experience">
-  <div class="section-header"><h2 class="section-title">Experience</h2><span class="section-num">03 / 06</span></div>
+  <div class="section-header"><h2 class="section-title">Experience</h2></div>
   <div class="timeline">
     <article class="experience-item"><time>2026.09 – 현재</time><h3>에프엔플레이스 · 메이드림</h3><p>매장 운영 및 고객 응대, 실제 업무 흐름과 운영 문제 파악. 개인 업무 자동화 프로젝트의 문제 발굴 배경.</p></article>
     <article class="experience-item"><time>2023.02 – 2026.05</time><h3>한우리핀테크 · 웹개발</h3><p>쇼핑몰 상품 카탈로그 구조, 카테고리 분류, 상품 등록 흐름, 할인 및 기획전 노출 로직과 결제 화면 개발.</p></article>
@@ -511,10 +496,11 @@
     <article class="experience-item"><time>2020.06 – 2021.05</time><h3>위지니 · 웹개발</h3><p>여행 대행사 홈페이지 및 웹서비스 개발, 배포 과정 참여.</p></article>
     <article class="experience-item"><time>2017.03 – 2019.11</time><h3>제이에스티나 · 면세점 판매</h3><p>신세계면세점에서 중국인 고객 대상 상품 안내 및 판매, 고객 요구사항 파악과 중국어 커뮤니케이션.</p></article>
   </div>
+  <div class="case-grid" style="margin-top:24px"><article class="case-card"><p class="project-tag company">회사 실무 · 한우리핀테크</p><h3>THX Pay</h3><p>결제 화면, PG API 프론트 연동, 성공·실패 처리 UI 구현. 결제 백엔드 전체 단독 구축 사례는 아닙니다.</p></article><article class="case-card"><p class="project-tag company">회사 실무 · 한우리핀테크</p><h3>THX Deal / THX Plus</h3><p>이커머스 상품 카탈로그·등록·노출 및 웹서비스 개발 업무. 내부 코드와 고객 데이터는 공개하지 않으며 상세 담당 범위는 면접에서 설명합니다.</p></article></div>
   <p class="note">웹개발 경력은 2019.11~2026.05 기간을 기준으로 산정하며, 중복되는 재직기간은 이중 합산하지 않습니다.</p>
 </section>
 <section id="skills">
-  <div class="section-header"><h2 class="section-title">Tech Stack</h2><span class="section-num">04 / 06</span></div>
+  <div class="section-header"><h2 class="section-title">Tech Stack</h2></div>
   <div class="skills-grid">
     <div class="skill-group"><p class="skill-group-title">Professional · 실무 경험</p><ul class="skill-list"><li class="primary">HTML / CSS / JavaScript</li><li class="primary">PHP / jQuery</li><li>웹 퍼블리싱 및 UI 개발</li><li>PG API 프론트 연동</li><li>Android / iOS WebView</li><li>요구사항 분석 및 웹서비스 유지보수</li></ul></div>
     <div class="skill-group"><p class="skill-group-title">Projects · 개인 프로젝트 활용</p><ul class="skill-list"><li class="primary">React / TypeScript</li><li class="primary">Next.js / Vite</li><li>Supabase · 인증 및 DB 활용</li><li>Vercel · 서비스 배포</li><li>Git / GitHub</li><li>AI 도구 활용 개발 및 프로토타이핑</li></ul></div>
@@ -523,35 +509,13 @@
   <p class="note">실무 경험과 개인 프로젝트 활용 기술, 앞으로 학습할 기술을 구분하여 표시합니다.</p>
 </section>
 <section id="about">
-  <div class="section-header"><h2 class="section-title">About</h2><span class="section-num">05 / 06</span></div>
+  <div class="section-header"><h2 class="section-title">About</h2></div>
   <div class="about-grid">
     <div class="about-stats"><div class="stat-item"><div class="stat-num">6+</div><div class="stat-label">Years of web development</div></div><div class="stat-item"><div class="stat-num">HSK 5</div><div class="stat-label">Chinese · 2026.07</div></div></div>
     <div class="about-text"><p>이커머스와 기업 웹서비스 개발 경험에 더해 면세점과 매장 운영 업무를 경험했습니다. <strong>고객이 실제로 겪는 문제를 이해하고 요구사항을 구현 가능한 기능으로 구체화하는 일</strong>에 관심이 있습니다.</p><p>잇작(ITJAK) 개인 프로젝트에서는 원가, 근무표, 재고 및 예약 등 반복되는 현장 업무의 효율화를 시도합니다. AI 도구를 활용한 빠른 프로토타이핑과 개발을 경험하고 있으며, 코드 검토·테스트·문서화 역량을 지속적으로 확장하고 있습니다.</p><p>앞으로 고객과 기술 조직을 연결하고 문제 분석부터 구현, 배포, 운영 지원까지 담당할 수 있는 솔루션 엔지니어로 성장하고자 합니다.</p></div>
   </div>
 </section>
-<section id="other">
-  <div class="section-header"><h2 class="section-title">Project Archive</h2><span class="section-num">06 / 06</span></div>
-  <p class="section-intro">서비스, 개인 개발 데모 및 이전 개발 기록을 분류했습니다. 소스가 비공개이거나 원본 확인이 필요한 경우에는 소개만 표시합니다.</p>
-  <div class="projects-grid">
-<article class="project-card"><p class="project-tag">Education · 개인 개발 서비스</p><h3 class="project-name">Memora</h3><p class="project-desc">사용자 맞춤 단어장과 다국어 암기 학습, 기억력 미니게임을 제공하는 웹앱. 이메일 인증 및 사용자별 데이터 관리 작업을 진행하고 있습니다.</p><div class="project-stack"><span class="stack-tag">React / Vite</span><span class="stack-tag">Supabase</span><span class="stack-tag">인증</span></div><div class="project-footer"><span class="project-url">배포 확인 · 소스 및 접근 제한 유지</span></div></article>
-<article class="project-card"><p class="project-tag">Lifestyle · 다국어 정보 서비스</p><h3 class="project-name">K-Survival Kit</h3><p class="project-desc">한국 정착을 준비하는 외국인을 위한 생활 정보, 가이드, 체크리스트 및 탐색 기능.</p><div class="project-stack"><span class="stack-tag">Next.js</span><span class="stack-tag">TypeScript</span><span class="stack-tag">i18n</span></div><div class="project-footer"><a class="project-link" href="https://www.ksurvivalkit.com/en" target="_blank" rel="noopener noreferrer">서비스 ↗</a></div></article>
-<article class="project-card"><p class="project-tag">Brand · 개인 디자인 프로젝트</p><h3 class="project-name">MADELIM 브랜드 웹사이트</h3><p class="project-desc">숲속 동화책을 펼치는 듯한 브랜드 경험, 메뉴 소개와 공간 안내를 담은 인터랙티브 웹사이트 프로토타입.</p><div class="project-stack"><span class="stack-tag">브랜딩</span><span class="stack-tag">반응형 UI</span><span class="stack-tag">다국어</span></div><div class="project-footer"><span class="project-url">개인 개발 사례 · 접근 제한 유지</span></div></article>
-<article class="project-card"><p class="project-tag">Education · 온라인 수업 서비스</p><h3 class="project-name">KoreanLive</h3><p class="project-desc">튜터 탐색, 예약, 크레딧 결제, 화상 수업을 연결하는 웹서비스 프로젝트.</p><div class="project-stack"><span class="stack-tag">Next.js</span><span class="stack-tag">Prisma</span><span class="stack-tag">Stripe</span><span class="stack-tag">Daily</span></div><div class="project-footer"><a class="project-link" href="https://koreanlive.live" target="_blank" rel="noopener noreferrer">서비스 ↗</a></div></article>
-<article class="project-card"><p class="project-tag">Travel · 개인 개발 서비스</p><h3 class="project-name">Trove</h3><p class="project-desc">여행자와 현지 가이드를 연결하며 투어 예약, 채팅, 리뷰 및 가이드 관리 화면을 제공하는 프로젝트.</p><div class="project-stack"><span class="stack-tag">Next.js</span><span class="stack-tag">Supabase</span><span class="stack-tag">TypeScript</span></div><div class="project-footer"><span class="project-url">비공개 소스 · 서비스 배포 이력 확인</span></div></article>
-<article class="project-card"><p class="project-tag">Education · 학습 도구</p><h3 class="project-name">NGSL 721 영어회화 학습실</h3><p class="project-desc">하루 15개 단어 학습과 학습 기록, 복습을 지원하는 개인용 학습 도구.</p><div class="project-stack"><span class="stack-tag">학습 UX</span><span class="stack-tag">진도 관리</span></div><div class="project-footer"><span class="project-url">접근 제한된 데모</span></div></article>
-<article class="project-card"><p class="project-tag">Education · 공개 학습 도구</p><h3 class="project-name">러시아어 발음표</h3><p class="project-desc">키릴 문자 33자의 발음 및 예시 단어, 음성, 확인 퀴즈를 제공하는 웹앱.</p><div class="project-stack"><span class="stack-tag">언어 학습</span><span class="stack-tag">퀴즈</span></div><div class="project-footer"><a class="project-link" href="https://russian-alphabet-study.rkdtksdnr93.chatgpt.site" target="_blank" rel="noopener noreferrer">학습 도구 ↗</a></div></article>
-<article class="project-card"><p class="project-tag">Business · 초기 개인용 도구</p><h3 class="project-name">근무 스케줄</h3><p class="project-desc">6명 직원의 월간 근무표 자동 편성, 희망 휴무 및 수동 변경 반영을 지원하는 초기 스케줄러.</p><div class="project-stack"><span class="stack-tag">스케줄링</span><span class="stack-tag">근무조건</span></div><div class="project-footer"><a class="project-link" href="https://shift-balance.rkdtksdnr93.chatgpt.site" target="_blank" rel="noopener noreferrer">데모 ↗</a></div></article>
-<article class="project-card"><p class="project-tag">Lifestyle · 개인용 도구</p><h3 class="project-name">나의 근무일지</h3><p class="project-desc">근무일 기록과 급여, 휴일·연장근무 수당 계산을 지원하는 웹앱.</p><div class="project-stack"><span class="stack-tag">기록 관리</span><span class="stack-tag">계산 로직</span></div><div class="project-footer"><a class="project-link" href="https://worklog-pay-574b.rkdtksdnr93.chatgpt.site" target="_blank" rel="noopener noreferrer">데모 ↗</a></div></article>
-<article class="project-card"><p class="project-tag">Lifestyle · 개인 개발 프로젝트</p><h3 class="project-name">GymBack / Self Gym</h3><p class="project-desc">운동 기록 및 다음 운동 제안 프로토타입과 개인 운동 관리 웹 프로젝트.</p><div class="project-stack"><span class="stack-tag">모바일 UX</span><span class="stack-tag">운동 관리</span></div><div class="project-footer"><a class="project-link" href="https://github.com/ksw9310/self-gym" target="_blank" rel="noopener noreferrer">GitHub ↗</a><span class="project-url">GymBack 미리보기 접근 제한</span></div></article>
-<article class="project-card"><p class="project-tag">ITJAK · 예약 시스템 데모</p><h3 class="project-name">온하루 스튜디오</h3><p class="project-desc">고객 예약 화면과 관리자 예약 관리 화면을 갖춘 소상공인 예약 홈페이지 데모.</p><div class="project-stack"><span class="stack-tag">React</span><span class="stack-tag">TypeScript</span><span class="stack-tag">Vite</span></div><div class="project-footer"><span class="project-url">원본 패키지 확인 · 공개 데모 링크 미등록</span></div></article>
-<article class="project-card"><p class="project-tag">Lifestyle · 개발 기록</p><h3 class="project-name">오늘얼마</h3><p class="project-desc">지출 입력 및 소비 기록을 정리하는 개인용 가계부 웹앱 개발 사례.</p><div class="project-stack"><span class="stack-tag">React</span><span class="stack-tag">TypeScript</span><span class="stack-tag">Recharts</span></div><div class="project-footer"><span class="project-url">원본 소스 확보 및 배포 여부 확인 필요</span></div></article>
-<article class="project-card"><p class="project-tag">Lifestyle · 개발 기록</p><h3 class="project-name">만원의행복</h3><p class="project-desc">만원 이하의 소비 장소를 지도에서 찾는 인앱 서비스 개발 사례.</p><div class="project-stack"><span class="stack-tag">React</span><span class="stack-tag">TypeScript</span><span class="stack-tag">Kakao Map</span></div><div class="project-footer"><span class="project-url">원본 소스 확보 및 배포 여부 확인 필요</span></div></article>
-<article class="project-card"><p class="project-tag">이전 개발 기록</p><h3 class="project-name">THX Deal / THX Plus</h3><p class="project-desc">회원, 상품·포인트 및 관리자 기능 등 이커머스 업무 관련 개발 경험. 구체적인 담당 범위는 별도 확인이 필요합니다.</p><div class="project-stack"><span class="stack-tag">이커머스</span><span class="stack-tag">관리 UI</span></div><div class="project-footer"><span class="project-url">회사 소스 및 내부 정보 비공개</span></div></article>
-<article class="project-card"><p class="project-tag">Community · 개발 기록</p><h3 class="project-name">개인회생 커뮤니티</h3><p class="project-desc">회원 및 게시판, 댓글, 신고, 공지와 운영 관리 기능을 갖춘 커뮤니티 개발 사례.</p><div class="project-stack"><span class="stack-tag">회원</span><span class="stack-tag">게시판</span><span class="stack-tag">관리 기능</span></div><div class="project-footer"><span class="project-url">원본 소스 확보 및 공개 여부 확인 필요</span></div></article>
-<article class="project-card"><p class="project-tag">ITJAK · 홈페이지 제작 데모</p><h3 class="project-name">결담 홈케어</h3><p class="project-desc">홈케어 브랜드 홈페이지 제작 포트폴리오용 데모.</p><div class="project-stack"><span class="stack-tag">브랜드 웹사이트</span><span class="stack-tag">HTML</span></div><div class="project-footer"><span class="project-url">원본 패키지 확인 · 공개 링크 미등록</span></div></article>
-<article class="project-card"><p class="project-tag">ITJAK · 유지보수 데모</p><h3 class="project-name">ITJAK Fix Lab</h3><p class="project-desc">PHP 웹사이트 오류 수정과 유지보수 역량을 보여주는 데모 프로젝트.</p><div class="project-stack"><span class="stack-tag">PHP</span><span class="stack-tag">디버깅</span></div><div class="project-footer"><span class="project-url">원본 패키지 확인 · 소스 비공개</span></div></article>
-  </div>
-</section>
+<section id="other"><div class="section-header"><h2 class="section-title">Additional Projects</h2></div><p class="section-intro">보조 개발 사례 · 소스 및 접근 권한은 기존 상태로 보관합니다.</p><div class="support-list"><article><h3>ITJAK Margin / MADELIM Margin</h3><p>메뉴 원가·레시피 관리 및 매장 맞춤형 데모</p></article><article><h3>ITJAK Shift</h3><p>희망 휴무 및 근무 조건을 반영하는 자동 편성 개발 사례</p></article><article><h3>MADELIM 브랜드 웹사이트</h3><p>공간·메뉴 소개용 인터랙티브 프로토타입</p></article><article><h3>Trove</h3><p>여행자·가이드 연결 서비스 및 결제 연동 기반</p></article><article><h3>ITJAK Fix Lab</h3><p>PHP 오류 수정 및 유지보수 데모</p></article></div></section>
 <section id="contact">
   <div class="section-header"><h2 class="section-title">Contact</h2><span class="section-num">GET IN TOUCH</span></div>
   <div class="contact-inner"><div class="contact-big">LET'S<br><span>WORK.</span></div><div class="contact-links"><a class="contact-link" href="mailto:rkdtksdnr93@gmail.com">Email ↗</a><a class="contact-link" href="https://github.com/ksw9310" target="_blank" rel="noopener noreferrer">GitHub ↗</a><a class="contact-link" href="https://www.ksurvivalkit.com/en" target="_blank" rel="noopener noreferrer">ksurvivalkit.com ↗</a></div></div>

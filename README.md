@@ -1,53 +1,54 @@
-# Kang Sangwook | Web Developer & Solution Engineering
+# 강상욱 · Kang Sangwook
 
-현장의 요구사항을 웹서비스와 업무 자동화 도구로 구현합니다. 웹개발 실무 경험, 고객 접점 업무 및 개인 서비스 개발을 구분하여 정리했습니다.
+**Web Application Developer | Solution Engineering**
 
-- GitHub: https://github.com/ksw9310
-- 포트폴리오: https://portfolio-ksw9310s-projects.vercel.app (접근 보호 설정이 적용될 수 있습니다.)
+6년 이상의 웹개발 실무와 이커머스·고객 접점 업무 경험을 바탕으로 요구사항을 기능으로 구체화합니다. 웹서비스 개발, 업무 자동화, 다국어 서비스 및 데이터 관리에 관심이 있습니다.
 
-## 주요 역량
+[취업용 포트폴리오](https://portfolio-ksw9310s-projects.vercel.app) · [GitHub](https://github.com/ksw9310)
 
-- 실무: HTML, CSS, JavaScript, PHP, jQuery, API 연동, 웹서비스 유지보수
-- 개인 프로젝트: React, TypeScript, Next.js, Vite, Supabase, Vercel, Git/GitHub
-- 관심 분야: 업무 자동화, B2B 솔루션, 다국어 웹서비스
+## 대표 프로젝트 5개
 
-## 대표 프로젝트
-
-| 프로젝트 | 구현·개발 범위 |
-| --- | --- |
-| ITJAK Margin Lab | 재료, 레시피 및 메뉴 원가·수익 관리 |
-| ITJAK Shift | 근무표 자동 편성 및 희망 휴무 반영 |
-| ITJAK Stock | 재고 및 입출고 관리 |
-| 메이드림 맞춤형 원가 관리 | 매장 맞춤형 원가 관리 프로토타입 |
-| TwoWorlds | 국제커플 계정 연결 및 생활 관리 앱 |
-| THX Pay | 결제 화면 및 PG API 프론트 연동 실무 |
-
-## 프로젝트 아카이브
-
-| 프로젝트 | 설명 | 공개 범위 / 링크 |
+| 프로젝트 | 주요 구현 범위 | 기술 및 상세 |
 | --- | --- | --- |
-| Memora | 사용자 맞춤 단어장과 다국어 암기 학습, 기억력 미니게임을 제공하는 웹앱. 이메일 인증 및 사용자별 데이터 관리 작업을 진행하고 있습니다. | 배포 확인 · 소스 및 접근 제한 유지 |
-| K-Survival Kit | 한국 정착을 준비하는 외국인을 위한 생활 정보, 가이드, 체크리스트 및 탐색 기능. | [서비스](https://www.ksurvivalkit.com/en) |
-| MADELIM 브랜드 웹사이트 | 숲속 동화책을 펼치는 듯한 브랜드 경험, 메뉴 소개와 공간 안내를 담은 인터랙티브 웹사이트 프로토타입. | 개인 개발 사례 · 접근 제한 유지 |
-| KoreanLive | 튜터 탐색, 예약, 크레딧 결제, 화상 수업을 연결하는 웹서비스 프로젝트. | [서비스](https://koreanlive.live) |
-| Trove | 여행자와 현지 가이드를 연결하며 투어 예약, 채팅, 리뷰 및 가이드 관리 화면을 제공하는 프로젝트. | 비공개 소스 · 서비스 배포 이력 확인 |
-| NGSL 721 영어회화 학습실 | 하루 15개 단어 학습과 학습 기록, 복습을 지원하는 개인용 학습 도구. | 접근 제한된 데모 |
-| 러시아어 발음표 | 키릴 문자 33자의 발음 및 예시 단어, 음성, 확인 퀴즈를 제공하는 웹앱. | [서비스](https://russian-alphabet-study.rkdtksdnr93.chatgpt.site) |
-| 근무 스케줄 | 6명 직원의 월간 근무표 자동 편성, 희망 휴무 및 수동 변경 반영을 지원하는 초기 스케줄러. | [서비스](https://shift-balance.rkdtksdnr93.chatgpt.site) |
-| 나의 근무일지 | 근무일 기록과 급여, 휴일·연장근무 수당 계산을 지원하는 웹앱. | [서비스](https://worklog-pay-574b.rkdtksdnr93.chatgpt.site) |
-| GymBack / Self Gym | 운동 기록 및 다음 운동 제안 프로토타입과 개인 운동 관리 웹 프로젝트. | [Self Gym 소스](https://github.com/ksw9310/self-gym) |
-| 온하루 스튜디오 | 고객 예약 화면과 관리자 예약 관리 화면을 갖춘 소상공인 예약 홈페이지 데모. | 원본 패키지 확인 · 공개 데모 링크 미등록 |
-| 오늘얼마 | 지출 입력 및 소비 기록을 정리하는 개인용 가계부 웹앱 개발 사례. | 원본 소스 확보 및 배포 여부 확인 필요 |
-| 만원의행복 | 만원 이하의 소비 장소를 지도에서 찾는 인앱 서비스 개발 사례. | 원본 소스 확보 및 배포 여부 확인 필요 |
-| THX Deal / THX Plus | 회원, 상품·포인트 및 관리자 기능 등 이커머스 업무 관련 개발 경험. 구체적인 담당 범위는 별도 확인이 필요합니다. | 회사 소스 및 내부 정보 비공개 |
-| 개인회생 커뮤니티 | 회원 및 게시판, 댓글, 신고, 공지와 운영 관리 기능을 갖춘 커뮤니티 개발 사례. | 원본 소스 확보 및 공개 여부 확인 필요 |
-| 결담 홈케어 | 홈케어 브랜드 홈페이지 데모 | 원본 패키지 확인 · 링크 미등록 |
-| ITJAK Fix Lab | PHP 오류 수정 및 유지보수 데모 | 원본 패키지 확인 · 소스 비공개 |
+| **[K-Survival Kit](https://portfolio-ksw9310s-projects.vercel.app/#project-ksk)** | 언어별 경로, 정착 가이드, 체크리스트, 주변 탐색 및 커뮤니티 관련 화면. | Next.js · React · TypeScript · Supabase · [서비스](https://www.ksurvivalkit.com/en) · [GitHub](https://github.com/ksw9310/k-survival-kit) |
+| **[Memora](https://portfolio-ksw9310s-projects.vercel.app/#project-memora)** | 비회원 로컬 저장, 이메일 인증, 사용자별 데이터 접근 제어, 학습 기록 동기화와 충돌 처리. | Vite · JavaScript · Supabase · PostgreSQL · 비공개 소스 |
+| **[ITJAK Stock](https://portfolio-ksw9310s-projects.vercel.app/#project-stock)** | 재고 계산, 음수 재고 방지, 쌍으로 기록하는 창고 이동, CSV 입출력, JSON 백업·복원. | TypeScript · 재고 계산 · 데이터 검증 · 비공개 소스 |
+| **[TwoWorlds](https://portfolio-ksw9310s-projects.vercel.app/#project-twoworlds)** | 이메일 인증, 초대코드, 공동 일정, 한국어·영어·러시아어 UI, 계정 삭제 관련 데이터 처리. | Vite · Supabase Auth · PostgreSQL · Realtime · 비공개 소스 |
+| **[KoreanLive](https://portfolio-ksw9310s-projects.vercel.app/#project-koreanlive)** | 학생·튜터 대시보드, 예약 및 크레딧, 결제·화상 수업 연동 코드. | Next.js · React · TypeScript · Prisma · Clerk · Stripe · Daily · [서비스](https://koreanlive.live) · [GitHub](https://github.com/ksw9310/korean-live) |
 
-## 포트폴리오 실행
+### 검증 범위
 
-정적 HTML 사이트입니다. `index.html`을 브라우저에서 열어 확인합니다. Vercel 배포 이력이 있습니다.
+- K-Survival Kit: 언어별 경로, 콘텐츠 및 커뮤니티 기능별 검증.
+- Memora: 실제 이메일 인증과 기록 동기화 추가 검증 필요.
+- ITJAK Stock: 브라우저 저장형 데모. 서버 동기화 및 다중 사용자 기능은 범위 외.
+- TwoWorlds: 배포 이력 확인. 두 사용자 가입·연결·실시간 동기화 추가 검증 필요.
+- KoreanLive: 예약·결제·화상 수업 전체 연동 검증 필요.
 
-## 소스 및 개인정보 보호
+## 실무 경험
 
-상업용 소스, 회사 내부 코드 및 고객 데이터는 공개 포트폴리오에 포함하지 않습니다. 접근 제한된 서비스의 공개 URL은 나열하지 않습니다. 구현 또는 배포를 다시 확인하지 못한 이전 개발 기록은 해당 상태를 표시합니다.
+- 한우리핀테크 (2023.02–2026.05): 이커머스 상품·카탈로그·노출 로직 및 결제 UI, PG API 프론트 연동. THX Pay, THX Deal / THX Plus 관련 개발 경험.
+- 굿데브 (2019.11–2023.02): 기업 고객사 웹사이트 및 상품 소개 개발, 요구사항 분석·구현·배포 참여.
+- 위지니 (2020.06–2021.05): 여행 관련 웹서비스 개발 및 배포 참여.
+- 매장 운영·고객 응대 경험을 업무 자동화 문제 발굴에 활용.
+
+개발 경력 산정 시 중복 재직 기간은 이중 합산하지 않습니다.
+
+## 기술 스택
+
+**실무:** HTML · CSS · JavaScript · PHP · jQuery · PG API 프론트 연동 · 유지보수
+
+**개인 프로젝트:** React · TypeScript · Next.js · Vite · Supabase · PostgreSQL · Vercel · Git/GitHub
+
+## 보조 개발 사례
+
+- **ITJAK Margin / MADELIM Margin** — 메뉴 원가·레시피 관리 및 매장 맞춤형 데모
+- **ITJAK Shift** — 희망 휴무 및 근무 조건을 반영하는 자동 편성 개발 사례
+- **MADELIM 브랜드 웹사이트** — 공간·메뉴 소개용 인터랙티브 프로토타입
+- **Trove** — 여행자·가이드 연결 서비스 및 결제 연동 기반
+- **ITJAK Fix Lab** — PHP 오류 수정 및 유지보수 데모
+
+회사 내부 코드, 고객 데이터, 상업용 소스는 공개하지 않습니다. 이전 프로젝트는 보관하며 대표 프로젝트에 집중합니다.
+
+## 포트폴리오 실행 및 배포
+
+정적 HTML 사이트입니다. `index.html`을 브라우저에서 열어 확인할 수 있습니다. Vercel과 연결된 기존 배포 프로젝트를 사용합니다. `portfolio.html`은 이전 링크 호환용 페이지입니다.
