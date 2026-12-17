@@ -3,7 +3,7 @@
 현장의 요구사항을 웹서비스와 업무 자동화 도구로 구현합니다. 웹개발 실무 경험, 고객 접점 업무 및 개인 서비스 개발을 구분하여 정리했습니다.
 
 - GitHub: https://github.com/ksw9310
-- 포트폴리오: https://portfolio-seven-zeta-s57xryi84h.vercel.app (접근 보호 설정이 적용될 수 있습니다.)
+- 포트폴리오: https://portfolio-ksw9310s-projects.vercel.app (접근 보호 설정이 적용될 수 있습니다.)
 
 ## 주요 역량
 
